@@ -1,7 +1,3 @@
-import os
-import streamlit as st
-import pdfplumber
-import requests
-import json
-import re
-import logging
+streamlit
+pdfplumber
+requests
